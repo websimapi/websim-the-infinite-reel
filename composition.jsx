@@ -2,7 +2,7 @@ import { jsxDEV } from "react/jsx-dev-runtime";
 import React from "react";
 import { AbsoluteFill, Sequence, Audio, Img, interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
-import { fade } from "@remotion/transitions/fade";
+import { fade } from "@remotion/transitions";
 const CLIP_FPS = 30;
 const DEFAULT_CLIP_DURATION = 5 * CLIP_FPS;
 const MovieSegment = ({ segment, isLast }) => {
